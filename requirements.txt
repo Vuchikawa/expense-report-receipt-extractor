@@ -1,0 +1,7 @@
+numpy
+langchain
+pillow
+pillow-heif
+pandas
+pydantic
+langchain-ollama
